@@ -1,0 +1,60 @@
+=== BOOKS DATASET - GROUND TRUTH ===
+File: books.csv
+Clean rows: 11,123   Columns: 12   Malformed rows excluded: 4
+Columns: ['bookID', 'title', 'authors', 'average_rating', 'isbn', 'isbn13', 'language_code', 'num_pages', 'ratings_count', 'text_reviews_count', 'publication_date', 'publisher']
+
+--- numeric columns ---
+
+[average_rating]
+   count    11123
+   mean     3.9341
+   std      0.3505
+   min      0.0000
+   median   3.9600
+   max      5.0000
+
+[num_pages]
+   count    11123
+   mean     336.4056
+   std      241.1526
+   min      0.0000
+   median   299.0000
+   max      6,576.0000
+
+[ratings_count]
+   count    11123
+   mean     17,942.8481
+   std      112,499.1535
+   min      0.0000
+   median   745.0000
+   max      4,597,666.0000
+
+[text_reviews_count]
+   count    11123
+   mean     542.0481
+   std      2,576.6196
+   min      0.0000
+   median   47.0000
+   max      94,265.0000
+
+--- key counts ---
+   unique authors     6,639
+   unique publishers  2,290
+
+   language_code distribution (top 8):
+      eng      8,908
+      en-US    1,408
+      spa      218
+      en-GB    214
+      fre      144
+      ger      99
+      jpn      46
+      mul      19
+
+--- factual answers ---
+   Total books (clean rows): 11,123
+   Most prolific author: Stephen King  (40 books)
+   Most-rated book: Twilight (Twilight  #1)  (4,597,666 ratings)
+   Highest average_rating (no min ratings): Comoediae 1: Acharenses/Equites/Nubes/Vespae/Pax/Aves  (5.00, 0 ratings)
+   Highest average_rating (>= 10,000 ratings): The Complete Calvin and Hobbes  (4.82)
+   Most common publisher: Vintage  (318 books)

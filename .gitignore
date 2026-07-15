@@ -1,0 +1,7 @@
+# never commit the datasets
+*.csv
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/

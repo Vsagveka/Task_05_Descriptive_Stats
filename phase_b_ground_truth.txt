@@ -1,0 +1,35 @@
+=== BOOKS - PHASE B METRIC GROUND TRUTH ===
+File: books.csv   Clean rows: 11,123
+
+--- METRIC 1: Most acclaimed author (>= 5 books) ---
+   Eligible authors: 384
+   Top 10 by mean average_rating:
+      4.709   Bill Watterson   (7 books)
+      4.566   Hiromu Arakawa/Akira Watanabe   (12 books)
+      4.556   Hiromu Arakawa/荒川弘/方郁仁   (8 books)
+      4.548   J.K. Rowling/Mary GrandPré   (6 books)
+      4.548   Hiromu Arakawa   (5 books)
+      4.514   J.K. Rowling   (11 books)
+      4.444   Karen Kingsbury/Gary Smalley   (5 books)
+      4.400   Hirohiko Araki/Hirohiko Araki   (7 books)
+      4.396   J.R.R. Tolkien   (17 books)
+      4.393   Karen Kingsbury   (8 books)
+
+--- METRIC 2: Hidden gems (rating >= 4.3, 100-745 ratings, >= 25 reviews) ---
+   Qualifying books: 91
+   Top 10:
+      4.70    404 ratings    30 reviews   The Price of the Ticket: Collected Nonfiction  1948-1985  — James Baldwin
+      4.69    730 ratings    36 reviews   The Sibley Field Guide to Birds of Western North America  — David Allen Sibley
+      4.59    641 ratings    63 reviews   The World's First Love: Mary  Mother of God  — Fulton J. Sheen
+      4.58    433 ratings    34 reviews   The More Than Complete Hitchhiker's Guide (Hitchhiker's Guide  #1-4 + short story)  — Douglas Adams
+      4.55    425 ratings    39 reviews   The Complete Novels  — Jane Austen/Karen Joy Fowler
+      4.55    300 ratings    31 reviews   The Complete Novels  — Jane Austen/Hugh  Thomson
+      4.51    461 ratings    29 reviews   Transcending the Levels of Consciousness: The Stairway to Enlightenment  — David R. Hawkins
+      4.50    682 ratings    43 reviews   The Lord of the Rings (The Lord of the Rings  #1-3)  — J.R.R. Tolkien
+      4.50    578 ratings    25 reviews   The Complete Pelican Shakespeare  — William Shakespeare/Stephen Orgel/A.R. Braunmuller
+      4.49    718 ratings    36 reviews   The Red Gloves Collection (Red Gloves  #1-4)  — Karen Kingsbury
+
+--- METRIC 3: Bookstore advisory (coach-question analog) ---
+   Dominant language segment: eng (8,908 books)
+   Recommended author to feature: Bill Watterson (mean rating 4.709 over 7 books)
+   Hidden gem to spotlight: The Price of the Ticket: Collected Nonfiction  1948-1985 — James Baldwin (rating 4.70, only 404 ratings)
